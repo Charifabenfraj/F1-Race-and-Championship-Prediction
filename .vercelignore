@@ -1,0 +1,10 @@
+# Fichiers inutiles sur Vercel (déploy plus léger)
+node_modules/
+frontend/node_modules/
+frontend/dist/
+personal notes/
+notebooks/
+dataset/models/*.joblib
+dataset/lap_times.csv
+__pycache__/
+.git/
