@@ -1,0 +1,22 @@
+# Dépendances
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build
+frontend/dist/
+*.log
+vite_log.txt
+
+# Modèles ML volumineux (régénérables via notebooks/)
+dataset/models/*.joblib
+
+# Perso (ne pas publier)
+personal notes/
+
+# Divers
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

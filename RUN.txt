@@ -1,0 +1,208 @@
+========================================================================
+ F1 MACHINE LEARNING - GUIDE DE LANCEMENT
+========================================================================
+
+STRUCTURE DU PROJET
+-------------------
+  F1_Machine_Learning\
+    backend\     -> API FastAPI (Python) sur le port 8000
+    frontend\    -> App React + Vite sur le port 5173
+    dataset\     -> Données CSV, modèles .joblib, prédictions
+    notebooks\   -> Notebooks Jupyter (exploration, training, etc.)
+
+PREREQUIS
+---------
+  - Python 3.13 (deja installe : C:\Users\chari\AppData\Local\Programs\Python\Python313)
+  - Node.js 18+ (deja installe : v22.17.0)
+
+  ATTENTION - "python" NE MARCHE PAS SUR CETTE MACHINE !
+  -----------------------------------------------
+  "python" pointe vers le Python embarqué de LibreOffice
+  (C:\Program Files\LibreOffice\program\python.exe) qui n'a PAS pip ni uvicorn.
+
+  -> UTILISER "py -3.13" A LA PLACE DE "python" PARTOUT DANS CE GUIDE.
+  -> UTILISER "py -3.13 -m pip" A LA PLACE DE "pip".
+
+  Vérifier :  py -3.13 --version   (doit afficher Python 3.13.x)
+
+------------------------------------------------------------------------
+ETAPE 1 : INSTALLER LES DEPENDANCES PYTHON (backend)
+------------------------------------------------------------------------
+  Ouvrir un terminal à la racine du projet (F1_Machine_Learning) :
+
+      py -3.13 -m pip install fastapi uvicorn pandas
+
+  (Deja fait sur cette machine - vérifier avec :
+   py -3.13 -c "import fastapi, uvicorn, pandas; print('OK')")
+
+  (Optionnel, pour lancer les notebooks Jupyter) :
+
+      py -3.13 -m pip install jupyter notebook scikit-learn matplotlib seaborn joblib
+
+------------------------------------------------------------------------
+ETAPE 2 : INSTALLER LES DEPENDANCES FRONTEND
+------------------------------------------------------------------------
+  Toujours dans le terminal, à la racine :
+
+      cd frontend
+      npm install
+      cd ..
+
+  (node_modules\ est déjà présent dans le projet, donc npm install
+   est rapide - il vérifie juste les packages)
+
+------------------------------------------------------------------------
+ETAPE 3 : LANCER LE BACKEND (terminal n°1)
+------------------------------------------------------------------------
+  IMPORTANT : ce doit être depuis la RACINE du projet
+  (D:\Personal_projoct\F1_Machine_Learning), PAS depuis backend\.
+
+      py -3.13 -m uvicorn backend.main:app --reload --port 8000
+
+  Vérifier que ça marche : ouvrir http://127.0.0.1:8000/health
+  -> doit répondre {"status":"ok", ...}
+  -> Documentation interactive : http://127.0.0.1:8000/docs
+  -> Laisser ce terminal ouvert (ne pas le fermer).
+
+  Si "py -3.13" ne fonctionne pas, utiliser le chemin complet :
+
+      "C:\Users\chari\AppData\Local\Programs\Python\Python313\python.exe" -m uvicorn backend.main:app --reload --port 8000
+
+  NOTE : le backend lit les fichiers de dataset\ et dataset\predictions\
+  au démarrage. Il doit TOUJOURS être lancé depuis la racine du projet,
+  sinon il ne trouvera pas les données.
+
+------------------------------------------------------------------------
+ETAPE 4 : LANCER LE FRONTEND (terminal n°2)
+------------------------------------------------------------------------
+  Ouvrir UN SECOND terminal (Ctrl+C dans le premier ne l'arrête pas
+  une fois le backend lancé - ouvrir un nouvel onglet/onglet PowerShell).
+
+  Dans ce second terminal :
+
+      cd frontend
+      npm run dev
+
+  Ouvrir dans le navigateur :  http://localhost:5173
+
+  Le frontend appelle l'API via un proxy Vite :
+      /api/*  ->  http://127.0.0.1:8000/*
+  (cf. frontend\vite.config.js) : le backend doit donc tourner sur le
+  port 8000, sinon les pages resteront vides.
+
+------------------------------------------------------------------------
+RESUME : LES 2 COMMANDES A LANCER (dans 2 terminals separes)
+------------------------------------------------------------------------
+
+  IMPORTANT : toujours depuis la racine D:\Personal_projoct\F1_Machine_Learning
+  et utiliser "py -3.13" (PAS "python").
+
+  Terminal 1 (backend - racine du projet) :
+      py -3.13 -m uvicorn backend.main:app --reload --port 8000
+
+  Terminal 2 (frontend - DANS le dossier frontend) :
+      cd frontend
+      npm run dev
+
+  Puis ouvrir : http://localhost:5173
+
+------------------------------------------------------------------------
+VERIFIER QUE TOUT MARCHE
+------------------------------------------------------------------------
+  - Backend :  http://127.0.0.1:8000/health
+              -> doit répondre {"status":"ok", ...}
+  - Frontend : http://localhost:5173
+              -> les pages (Predictions, Drivers, Stats) s'affichent
+                 avec des données (pas d'erreurs "API ... -> 404/000")
+
+  Endpoints utiles :
+      /health          état de l'API
+      /predictions     prédictions des 3 GP restants 2026
+      /championship    classement réel du championnat 2026
+      /drivers         classement prédictif des pilotes
+      /favorites       favoris des GP
+      /stats           statistiques dataset + modèles
+      /docs            interface interactive Swagger
+
+------------------------------------------------------------------------
+LANCEMENT OPTIONAL : LES NOTEBOOKS JUPYTER
+------------------------------------------------------------------------
+  (Uniquement si tu veux ré-explorer les données ou ré-entraîner
+  les modèles - ce n'est PAS nécessaire pour faire tourner l'app)
+
+      py -3.13 -m pip install jupyter
+      py -3.13 -m jupyter notebook
+
+  Puis ouvrir dans l'interface Jupyter :
+      notebooks\01_data_exploration.ipynb
+      notebooks\02_data_cleaning.ipynb
+      notebooks\03_feature_engineering.ipynb
+      notebooks\04_model_training.ipynb
+      notebooks\05_F1_2026_Future_Predictions.ipynb
+
+  Ordre conseillé : 01 -> 02 -> 03 -> 04 -> 05
+  Les résultats sont écrits dans dataset\features\ et dataset\models\.
+
+------------------------------------------------------------------------
+DEPANNAGE (PROBLEMES FREQUENTS)
+------------------------------------------------------------------------
+  1) "No module named uvicorn" / "No module named fastapi"
+     -> "python" pointe vers le Python de LibreOffice (sans pip).
+        UTILISER "py -3.13" à la place de "python" :
+
+        py -3.13 -m uvicorn backend.main:app --reload --port 8000
+
+  2) "ModuleNotFoundError: No module named 'fastapi'" (ou pandas)
+     -> Re-taper : py -3.13 -m pip install fastapi uvicorn pandas
+
+  2bis) "cd : Impossible de trouver le chemin backend\backend"
+     -> Tu étais déjà dans backend\. Le backend se lance DEPUIS LA RACINE :
+        cd D:\Personal_projoct\F1_Machine_Learning
+        py -3.13 -m uvicorn backend.main:app --reload --port 8000
+
+  2ter) "npm error ENOENT ... D:\Personal_projoct\F1_Machine_Learning\package.json"
+     -> npm run dev a été lancé depuis la racine. Le faire depuis frontend\ :
+        cd frontend
+        npm run dev
+
+  3) "Cannot GET /" ou page blanche sur localhost:5173
+     -> Le backend n'est pas lancé, ou pas sur le port 8000.
+        Lancer l'étape 3 puis recharger la page (F5).
+
+  4) Erreur "API /health -> 000" dans la console du navigateur
+     -> Backend éteint ou en erreur. Regarder le terminal 1 :
+        s'il y a un traceback, c'est qu'un fichier de dataset\
+        est manquant ou corrompu.
+
+  5) Port déjà utilisé
+     -> Changer le port, backend :
+          py -3.13 -m uvicorn backend.main:app --reload --port 8001
+        et mettre à jour frontend\vite.config.js (target: ...:8001),
+        frontend :
+          npm run dev -- --port 5174
+
+  6) "EADDRINUSE" sur le port 5173
+     -> Un ancien npm run dev tourne encore. Fermer les anciens
+        terminaux, ou lancer : npm run dev -- --port 5174
+
+  7) npm install échoue
+     -> Vérifier node --version (>= 18). Supprimer node_modules\
+        puis relancer :
+          Remove-Item -Recurse -Force frontend\node_modules  (PowerShell)
+          cd frontend
+          npm install
+
+  8) Les prédictions affichent 0 GP
+     -> dataset\predictions\ doit contenir les fichiers
+        2026_r22_qatar_PRE.csv, 2026_r23_abu_dhabi_PRE.csv
+        et 2026_resume_favoris.csv.
+        (Le GP de Las Vegas r21 est déjà joué -> rangé dans
+        dataset\predictions\history\)
+        S'ils manquent, relancer le notebook 05.
+
+------------------------------------------------------------------------
+ARRETER LE PROJET
+------------------------------------------------------------------------
+  Dans chaque terminal :  Ctrl + C
+
+========================================================================
