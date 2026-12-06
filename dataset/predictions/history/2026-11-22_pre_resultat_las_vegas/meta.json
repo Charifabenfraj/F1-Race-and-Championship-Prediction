@@ -1,0 +1,13 @@
+{
+  "id": "2026-11-22_pre_resultat_las_vegas",
+  "label": "Prédictions avant résultat du GP de Las Vegas 2026",
+  "created_at": "2026-11-22T06:52:39",
+  "description": "Snapshot des prédictions PRE/POST générées avant l'intégration du résultat réel du Las Vegas Grand Prix (round 21).",
+  "files": [
+    "2026_r21_las_vegas_POST.csv",
+    "2026_r21_las_vegas_PRE.csv",
+    "2026_r22_qatar_PRE.csv",
+    "2026_r23_abu_dhabi_PRE.csv",
+    "2026_resume_favoris.csv"
+  ]
+}

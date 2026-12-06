@@ -1,0 +1,23 @@
+pred_rank,driver_name,team_ref,driverId,constructorId,grid,pred_position_raw,podium_proba,gp_name,gp_date
+1,Max Verstappen,red_bull,830,9,1,3.698,0.9403,Las Vegas Grand Prix,2026-11-22
+2,Andrea Kimi Antonelli,mercedes,863,131,6,4.463,0.8334,Las Vegas Grand Prix,2026-11-22
+3,George Russell,mercedes,847,131,2,4.867,0.8842,Las Vegas Grand Prix,2026-11-22
+4,Lando Norris,mclaren,846,1,3,5.048,0.8606,Las Vegas Grand Prix,2026-11-22
+5,Isack Hadjar,red_bull,865,9,4,6.981,0.8173,Las Vegas Grand Prix,2026-11-22
+6,Oscar Piastri,mclaren,857,1,17,9.144,0.2024,Las Vegas Grand Prix,2026-11-22
+7,Liam Lawson,rb,859,215,7,9.186,0.1286,Las Vegas Grand Prix,2026-11-22
+8,Lewis Hamilton,ferrari,1,6,11,9.29,0.1202,Las Vegas Grand Prix,2026-11-22
+9,Charles Leclerc,ferrari,844,6,10,9.427,0.2721,Las Vegas Grand Prix,2026-11-22
+10,Arvid Lindblad,rb,866,215,5,9.699,0.184,Las Vegas Grand Prix,2026-11-22
+11,Pierre Gasly,alpine,842,214,8,11.676,0.0783,Las Vegas Grand Prix,2026-11-22
+12,Franco Colapinto,alpine,861,214,9,12.433,0.0419,Las Vegas Grand Prix,2026-11-22
+13,Nico Hülkenberg,audi,807,217,12,12.81,0.0313,Las Vegas Grand Prix,2026-11-22
+14,Gabriel Bortoleto,audi,864,217,13,13.593,0.0238,Las Vegas Grand Prix,2026-11-22
+15,Alexander Albon,williams,848,3,14,14.98,0.0211,Las Vegas Grand Prix,2026-11-22
+16,Rafael Câmara,haas,868,210,15,15.055,0.0153,Las Vegas Grand Prix,2026-11-22
+17,Carlos Sainz,williams,832,3,20,15.499,0.0133,Las Vegas Grand Prix,2026-11-22
+18,Fernando Alonso,aston_martin,4,117,18,16.13,0.0133,Las Vegas Grand Prix,2026-11-22
+19,Oliver Bearman,haas,860,210,22,16.367,0.0132,Las Vegas Grand Prix,2026-11-22
+20,Sergio Pérez,cadillac,815,216,16,16.908,0.0137,Las Vegas Grand Prix,2026-11-22
+21,Lance Stroll,aston_martin,840,117,21,17.059,0.0153,Las Vegas Grand Prix,2026-11-22
+22,Valtteri Bottas,cadillac,822,216,19,18.145,0.0123,Las Vegas Grand Prix,2026-11-22

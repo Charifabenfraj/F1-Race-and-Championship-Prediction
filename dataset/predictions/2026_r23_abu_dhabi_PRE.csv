@@ -1,0 +1,23 @@
+pred_rank,driver_name,team_ref,driverId,constructorId,pred_position_raw,podium_proba,n_train,gp_name,gp_date
+1,Max Verstappen,red_bull,830,9,2.876,0.9178,27678,Abu Dhabi Grand Prix,2026-12-06
+2,Lando Norris,mclaren,846,1,5.298,0.8114,27678,Abu Dhabi Grand Prix,2026-12-06
+3,Andrea Kimi Antonelli,mercedes,863,131,5.491,0.8942,27678,Abu Dhabi Grand Prix,2026-12-06
+4,George Russell,mercedes,847,131,6.037,0.7935,27678,Abu Dhabi Grand Prix,2026-12-06
+5,Lewis Hamilton,ferrari,1,6,6.526,0.6753,27678,Abu Dhabi Grand Prix,2026-12-06
+6,Charles Leclerc,ferrari,844,6,7.215,0.761,27678,Abu Dhabi Grand Prix,2026-12-06
+7,Isack Hadjar,red_bull,865,9,7.427,0.7559,27678,Abu Dhabi Grand Prix,2026-12-06
+8,Oscar Piastri,mclaren,857,1,8.076,0.3471,27678,Abu Dhabi Grand Prix,2026-12-06
+9,Liam Lawson,rb,859,215,11.332,0.1562,27678,Abu Dhabi Grand Prix,2026-12-06
+10,Arvid Lindblad,rb,866,215,12.253,0.0555,27678,Abu Dhabi Grand Prix,2026-12-06
+11,Nico Hülkenberg,audi,807,217,12.751,0.0598,27678,Abu Dhabi Grand Prix,2026-12-06
+12,Gabriel Bortoleto,audi,864,217,13.417,0.0601,27678,Abu Dhabi Grand Prix,2026-12-06
+13,Pierre Gasly,alpine,842,214,13.58,0.0529,27678,Abu Dhabi Grand Prix,2026-12-06
+14,Franco Colapinto,alpine,861,214,14.045,0.0442,27678,Abu Dhabi Grand Prix,2026-12-06
+15,Oliver Bearman,haas,860,210,14.556,0.0369,27678,Abu Dhabi Grand Prix,2026-12-06
+16,Fernando Alonso,aston_martin,4,117,14.718,0.041,27678,Abu Dhabi Grand Prix,2026-12-06
+17,Carlos Sainz,williams,832,3,15.237,0.0364,27678,Abu Dhabi Grand Prix,2026-12-06
+18,Alexander Albon,williams,848,3,15.338,0.053,27678,Abu Dhabi Grand Prix,2026-12-06
+19,Rafael Câmara,haas,868,210,15.767,0.0337,27678,Abu Dhabi Grand Prix,2026-12-06
+20,Lance Stroll,aston_martin,840,117,15.894,0.0538,27678,Abu Dhabi Grand Prix,2026-12-06
+21,Sergio Pérez,cadillac,815,216,18.011,0.0283,27678,Abu Dhabi Grand Prix,2026-12-06
+22,Valtteri Bottas,cadillac,822,216,18.241,0.0267,27678,Abu Dhabi Grand Prix,2026-12-06
