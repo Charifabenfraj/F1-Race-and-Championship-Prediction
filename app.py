@@ -1,8 +1,8 @@
-"""Point d'entrée Vercel — monte l'API FastAPI sous /api."""
+"""Entrypoint Vercel (services) — FastAPI monté sous /api."""
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
 from fastapi import FastAPI  # noqa: E402
