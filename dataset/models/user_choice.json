@@ -1,0 +1,140 @@
+{
+  "CHOIX": {
+    "reg_pre": "ExtraTrees",
+    "clf_pre": "HistGradientBoosting",
+    "reg_post": "ExtraTrees",
+    "clf_post": "HistGradientBoosting"
+  },
+  "finalists": {
+    "reg_pre": {
+      "#1": {
+        "scenario": "PRE (avant quali)",
+        "task": "Regression",
+        "model": "ExtraTrees",
+        "MAE": 3.638896568062931,
+        "RMSE": 4.60480553603326,
+        "R2": 0.3950399598640676,
+        "F1": NaN,
+        "ROC_AUC": NaN
+      },
+      "#2": {
+        "scenario": "PRE (avant quali)",
+        "task": "Regression",
+        "model": "HistGradientBoosting",
+        "MAE": 3.6470063346226747,
+        "RMSE": 4.618659107352553,
+        "R2": 0.3913944361117543,
+        "F1": NaN,
+        "ROC_AUC": NaN
+      }
+    },
+    "clf_pre": {
+      "#1": {
+        "scenario": "PRE (avant quali)",
+        "task": "Classification",
+        "model": "HistGradientBoosting",
+        "MAE": NaN,
+        "RMSE": NaN,
+        "R2": NaN,
+        "F1": 0.5641025641025641,
+        "ROC_AUC": 0.894400746409675
+      },
+      "#2": {
+        "scenario": "PRE (avant quali)",
+        "task": "Classification",
+        "model": "ExtraTrees",
+        "MAE": NaN,
+        "RMSE": NaN,
+        "R2": NaN,
+        "F1": 0.5697808535178778,
+        "ROC_AUC": 0.8928406084656083
+      }
+    },
+    "reg_post": {
+      "#1": {
+        "scenario": "POST (apres quali)",
+        "task": "Regression",
+        "model": "ExtraTrees",
+        "MAE": 3.2500558556211097,
+        "RMSE": 4.226954752238795,
+        "R2": 0.49024757802873997,
+        "F1": NaN,
+        "ROC_AUC": NaN
+      },
+      "#2": {
+        "scenario": "POST (apres quali)",
+        "task": "Regression",
+        "model": "HistGradientBoosting",
+        "MAE": 3.2673665803659153,
+        "RMSE": 4.254962693983866,
+        "R2": 0.48346992494274577,
+        "F1": NaN,
+        "ROC_AUC": NaN
+      }
+    },
+    "clf_post": {
+      "#1": {
+        "scenario": "POST (apres quali)",
+        "task": "Classification",
+        "model": "HistGradientBoosting",
+        "MAE": NaN,
+        "RMSE": NaN,
+        "R2": NaN,
+        "F1": 0.6269035532994924,
+        "ROC_AUC": 0.9393955498866213
+      },
+      "#2": {
+        "scenario": "POST (apres quali)",
+        "task": "Classification",
+        "model": "RandomForest",
+        "MAE": NaN,
+        "RMSE": NaN,
+        "R2": NaN,
+        "F1": 0.6581560283687943,
+        "ROC_AUC": 0.9384684429327287
+      }
+    }
+  },
+  "metrics_of_chosen": {
+    "reg_pre": {
+      "scenario": "PRE (avant quali)",
+      "task": "Regression",
+      "model": "ExtraTrees",
+      "MAE": 3.638896568062931,
+      "RMSE": 4.60480553603326,
+      "R2": 0.3950399598640676,
+      "F1": NaN,
+      "ROC_AUC": NaN
+    },
+    "clf_pre": {
+      "scenario": "PRE (avant quali)",
+      "task": "Classification",
+      "model": "HistGradientBoosting",
+      "MAE": NaN,
+      "RMSE": NaN,
+      "R2": NaN,
+      "F1": 0.5641025641025641,
+      "ROC_AUC": 0.894400746409675
+    },
+    "reg_post": {
+      "scenario": "POST (apres quali)",
+      "task": "Regression",
+      "model": "ExtraTrees",
+      "MAE": 3.2500558556211097,
+      "RMSE": 4.226954752238795,
+      "R2": 0.49024757802873997,
+      "F1": NaN,
+      "ROC_AUC": NaN
+    },
+    "clf_post": {
+      "scenario": "POST (apres quali)",
+      "task": "Classification",
+      "model": "HistGradientBoosting",
+      "MAE": NaN,
+      "RMSE": NaN,
+      "R2": NaN,
+      "F1": 0.6269035532994924,
+      "ROC_AUC": 0.9393955498866213
+    }
+  }
+}

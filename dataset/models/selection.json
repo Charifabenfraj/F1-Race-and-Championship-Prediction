@@ -1,0 +1,163 @@
+{
+  "finalists": {
+    "reg_pre": {
+      "#1": {
+        "scenario": "PRE (avant quali)",
+        "task": "Regression",
+        "model": "ExtraTrees",
+        "MAE": 3.638896568062931,
+        "RMSE": 4.60480553603326,
+        "R2": 0.3950399598640676,
+        "F1": NaN,
+        "ROC_AUC": NaN
+      },
+      "#2": {
+        "scenario": "PRE (avant quali)",
+        "task": "Regression",
+        "model": "HistGradientBoosting",
+        "MAE": 3.6470063346226747,
+        "RMSE": 4.618659107352553,
+        "R2": 0.3913944361117543,
+        "F1": NaN,
+        "ROC_AUC": NaN
+      }
+    },
+    "clf_pre": {
+      "#1": {
+        "scenario": "PRE (avant quali)",
+        "task": "Classification",
+        "model": "HistGradientBoosting",
+        "MAE": NaN,
+        "RMSE": NaN,
+        "R2": NaN,
+        "F1": 0.5641025641025641,
+        "ROC_AUC": 0.894400746409675
+      },
+      "#2": {
+        "scenario": "PRE (avant quali)",
+        "task": "Classification",
+        "model": "ExtraTrees",
+        "MAE": NaN,
+        "RMSE": NaN,
+        "R2": NaN,
+        "F1": 0.5697808535178778,
+        "ROC_AUC": 0.8928406084656083
+      }
+    },
+    "reg_post": {
+      "#1": {
+        "scenario": "POST (apres quali)",
+        "task": "Regression",
+        "model": "ExtraTrees",
+        "MAE": 3.2500558556211097,
+        "RMSE": 4.226954752238795,
+        "R2": 0.49024757802873997,
+        "F1": NaN,
+        "ROC_AUC": NaN
+      },
+      "#2": {
+        "scenario": "POST (apres quali)",
+        "task": "Regression",
+        "model": "HistGradientBoosting",
+        "MAE": 3.2673665803659153,
+        "RMSE": 4.254962693983866,
+        "R2": 0.48346992494274577,
+        "F1": NaN,
+        "ROC_AUC": NaN
+      }
+    },
+    "clf_post": {
+      "#1": {
+        "scenario": "POST (apres quali)",
+        "task": "Classification",
+        "model": "HistGradientBoosting",
+        "MAE": NaN,
+        "RMSE": NaN,
+        "R2": NaN,
+        "F1": 0.6269035532994924,
+        "ROC_AUC": 0.9393955498866213
+      },
+      "#2": {
+        "scenario": "POST (apres quali)",
+        "task": "Classification",
+        "model": "RandomForest",
+        "MAE": NaN,
+        "RMSE": NaN,
+        "R2": NaN,
+        "F1": 0.6581560283687943,
+        "ROC_AUC": 0.9384684429327287
+      }
+    }
+  },
+  "selection_default": {
+    "reg_pre": "ExtraTrees",
+    "clf_pre": "HistGradientBoosting",
+    "reg_post": "ExtraTrees",
+    "clf_post": "HistGradientBoosting"
+  },
+  "note": "Choix final de l'utilisateur dans la cellule 10 / notebook 05.",
+  "feature_cols_pre": [
+    "form_last5_position",
+    "form_last10_points",
+    "podium_rate_last10",
+    "dnfs_last5",
+    "season_points_before",
+    "driver_experience",
+    "driver_age",
+    "team_form_last10_position",
+    "team_points_before",
+    "team_podium_rate_last10",
+    "year",
+    "round",
+    "gp_in_season",
+    "has_sprint",
+    "circuit_alt",
+    "circuit_lat",
+    "form_last5_position_was_missing"
+  ],
+  "feature_cols_post": [
+    "form_last5_position",
+    "form_last10_points",
+    "podium_rate_last10",
+    "dnfs_last5",
+    "season_points_before",
+    "driver_experience",
+    "driver_age",
+    "team_form_last10_position",
+    "team_points_before",
+    "team_podium_rate_last10",
+    "year",
+    "round",
+    "gp_in_season",
+    "has_sprint",
+    "circuit_alt",
+    "circuit_lat",
+    "grid",
+    "qualif_position",
+    "qualif_gap_to_pole",
+    "qualified_in_q3",
+    "q1_sec",
+    "q2_sec",
+    "q3_sec",
+    "team_grid_gap",
+    "is_team_pole_sitter",
+    "form_last5_position_was_missing",
+    "qualif_gap_to_pole_was_missing",
+    "q3_sec_was_missing",
+    "grid_was_missing"
+  ],
+  "train_years": "1950-2022",
+  "test_years": "2023-2026",
+  "seed": 42,
+  "warning": "Predictions = estimations probabilistes, pas des resultats certains.",
+  "saved_models": {
+    "reg_pre_rank1": "reg_pre_rank1_ExtraTrees.joblib",
+    "reg_pre_rank2": "reg_pre_rank2_HistGradientBoosting.joblib",
+    "clf_pre_rank1": "clf_pre_rank1_HistGradientBoosting.joblib",
+    "clf_pre_rank2": "clf_pre_rank2_ExtraTrees.joblib",
+    "reg_post_rank1": "reg_post_rank1_ExtraTrees.joblib",
+    "reg_post_rank2": "reg_post_rank2_HistGradientBoosting.joblib",
+    "clf_post_rank1": "clf_post_rank1_HistGradientBoosting.joblib",
+    "clf_post_rank2": "clf_post_rank2_RandomForest.joblib"
+  }
+}
