@@ -1,0 +1,466 @@
+
+======================================================================
+FICHIER : circuits.csv
+======================================================================
+
+Dimensions : (78, 9)
+
+COLONNES :
+['circuitId', 'circuitRef', 'name', 'location', 'country', 'lat', 'lng', 'alt', 'url']
+
+TYPES :
+circuitId       int64
+circuitRef        str
+name              str
+location          str
+country           str
+lat           float64
+lng           float64
+alt             int64
+url               str
+dtype: object
+
+VALEURS MANQUANTES :
+circuitId     0
+circuitRef    0
+name          0
+location      0
+country       0
+lat           0
+lng           0
+alt           0
+url           0
+dtype: int64
+
+
+======================================================================
+FICHIER : constructor_results.csv
+======================================================================
+
+Dimensions : (13085, 5)
+
+COLONNES :
+['constructorResultsId', 'raceId', 'constructorId', 'points', 'status']
+
+TYPES :
+constructorResultsId      int64
+raceId                    int64
+constructorId             int64
+points                  float64
+status                      str
+dtype: object
+
+VALEURS MANQUANTES :
+constructorResultsId    0
+raceId                  0
+constructorId           0
+points                  0
+status                  0
+dtype: int64
+
+
+======================================================================
+FICHIER : constructor_standings.csv
+======================================================================
+
+Dimensions : (13851, 7)
+
+COLONNES :
+['constructorStandingsId', 'raceId', 'constructorId', 'points', 'position', 'positionText', 'wins']
+
+TYPES :
+constructorStandingsId      int64
+raceId                      int64
+constructorId               int64
+points                    float64
+position                    int64
+positionText                  str
+wins                        int64
+dtype: object
+
+VALEURS MANQUANTES :
+constructorStandingsId    0
+raceId                    0
+constructorId             0
+points                    0
+position                  0
+positionText              0
+wins                      0
+dtype: int64
+
+
+======================================================================
+FICHIER : constructors.csv
+======================================================================
+
+Dimensions : (214, 5)
+
+COLONNES :
+['constructorId', 'constructorRef', 'name', 'nationality', 'url']
+
+TYPES :
+constructorId     int64
+constructorRef      str
+name                str
+nationality         str
+url                 str
+dtype: object
+
+VALEURS MANQUANTES :
+constructorId     0
+constructorRef    0
+name              0
+nationality       0
+url               0
+dtype: int64
+
+
+======================================================================
+FICHIER : driver_standings.csv
+======================================================================
+
+Dimensions : (35813, 7)
+
+COLONNES :
+['driverStandingsId', 'raceId', 'driverId', 'points', 'position', 'positionText', 'wins']
+
+TYPES :
+driverStandingsId      int64
+raceId                 int64
+driverId               int64
+points               float64
+position                 str
+positionText             str
+wins                   int64
+dtype: object
+
+VALEURS MANQUANTES :
+driverStandingsId    0
+raceId               0
+driverId             0
+points               0
+position             0
+positionText         0
+wins                 0
+dtype: int64
+
+
+======================================================================
+FICHIER : drivers.csv
+======================================================================
+
+Dimensions : (867, 9)
+
+COLONNES :
+['driverId', 'driverRef', 'number', 'code', 'forename', 'surname', 'dob', 'nationality', 'url']
+
+TYPES :
+driverId       int64
+driverRef        str
+number           str
+code             str
+forename         str
+surname          str
+dob              str
+nationality      str
+url              str
+dtype: object
+
+VALEURS MANQUANTES :
+driverId       0
+driverRef      0
+number         0
+code           0
+forename       0
+surname        0
+dob            0
+nationality    0
+url            0
+dtype: int64
+
+
+======================================================================
+FICHIER : lap_times.csv
+======================================================================
+
+Dimensions : (889343, 6)
+
+COLONNES :
+['raceId', 'driverId', 'lap', 'position', 'time', 'milliseconds']
+
+TYPES :
+raceId          int64
+driverId        int64
+lap             int64
+position        int64
+time              str
+milliseconds    int64
+dtype: object
+
+VALEURS MANQUANTES :
+raceId          0
+driverId        0
+lap             0
+position        0
+time            0
+milliseconds    0
+dtype: int64
+
+
+======================================================================
+FICHIER : pit_stops.csv
+======================================================================
+
+Dimensions : (22950, 7)
+
+COLONNES :
+['raceId', 'driverId', 'stop', 'lap', 'time', 'duration', 'milliseconds']
+
+TYPES :
+raceId          int64
+driverId        int64
+stop            int64
+lap             int64
+time              str
+duration          str
+milliseconds      str
+dtype: object
+
+VALEURS MANQUANTES :
+raceId          0
+driverId        0
+stop            0
+lap             0
+time            0
+duration        0
+milliseconds    0
+dtype: int64
+
+
+======================================================================
+FICHIER : qualifying.csv
+======================================================================
+
+Dimensions : (11408, 9)
+
+COLONNES :
+['qualifyId', 'raceId', 'driverId', 'constructorId', 'number', 'position', 'q1', 'q2', 'q3']
+
+TYPES :
+qualifyId        int64
+raceId           int64
+driverId         int64
+constructorId    int64
+number             str
+position         int64
+q1                 str
+q2                 str
+q3                 str
+dtype: object
+
+VALEURS MANQUANTES :
+qualifyId        0
+raceId           0
+driverId         0
+constructorId    0
+number           0
+position         0
+q1               0
+q2               0
+q3               0
+dtype: int64
+
+
+======================================================================
+FICHIER : races.csv
+======================================================================
+
+Dimensions : (1172, 18)
+
+COLONNES :
+['raceId', 'year', 'round', 'circuitId', 'name', 'date', 'time', 'url', 'fp1_date', 'fp1_time', 'fp2_date', 'fp2_time', 'fp3_date', 'fp3_time', 'quali_date', 'quali_time', 'sprint_date', 'sprint_time']
+
+TYPES :
+raceId         int64
+year           int64
+round          int64
+circuitId      int64
+name             str
+date             str
+time             str
+url              str
+fp1_date         str
+fp1_time         str
+fp2_date         str
+fp2_time         str
+fp3_date         str
+fp3_time         str
+quali_date       str
+quali_time       str
+sprint_date      str
+sprint_time      str
+dtype: object
+
+VALEURS MANQUANTES :
+raceId         0
+year           0
+round          0
+circuitId      0
+name           0
+date           0
+time           0
+url            0
+fp1_date       0
+fp1_time       0
+fp2_date       0
+fp2_time       0
+fp3_date       0
+fp3_time       0
+quali_date     0
+quali_time     0
+sprint_date    0
+sprint_time    0
+dtype: int64
+
+
+======================================================================
+FICHIER : results.csv
+======================================================================
+
+Dimensions : (27678, 18)
+
+COLONNES :
+['resultId', 'raceId', 'driverId', 'constructorId', 'number', 'grid', 'position', 'positionText', 'positionOrder', 'points', 'laps', 'time', 'milliseconds', 'fastestLap', 'rank', 'fastestLapTime', 'fastestLapSpeed', 'statusId']
+
+TYPES :
+resultId             int64
+raceId               int64
+driverId             int64
+constructorId        int64
+number                 str
+grid                   str
+position               str
+positionText           str
+positionOrder        int64
+points             float64
+laps                 int64
+time                   str
+milliseconds           str
+fastestLap             str
+rank                   str
+fastestLapTime         str
+fastestLapSpeed        str
+statusId             int64
+dtype: object
+
+VALEURS MANQUANTES :
+resultId           0
+raceId             0
+driverId           0
+constructorId      0
+number             0
+grid               0
+position           0
+positionText       0
+positionOrder      0
+points             0
+laps               0
+time               0
+milliseconds       0
+fastestLap         0
+rank               0
+fastestLapTime     0
+fastestLapSpeed    0
+statusId           0
+dtype: int64
+
+
+======================================================================
+FICHIER : seasons.csv
+======================================================================
+
+Dimensions : (77, 2)
+
+COLONNES :
+['year', 'url']
+
+TYPES :
+year    int64
+url       str
+dtype: object
+
+VALEURS MANQUANTES :
+year    0
+url     0
+dtype: int64
+
+
+======================================================================
+FICHIER : sprint_results.csv
+======================================================================
+
+Dimensions : (612, 17)
+
+COLONNES :
+['resultId', 'raceId', 'driverId', 'constructorId', 'number', 'grid', 'position', 'positionText', 'positionOrder', 'points', 'laps', 'time', 'milliseconds', 'fastestLap', 'fastestLapTime', 'statusId', 'rank']
+
+TYPES :
+resultId          int64
+raceId            int64
+driverId          int64
+constructorId     int64
+number            int64
+grid              int64
+position            str
+positionText        str
+positionOrder     int64
+points            int64
+laps              int64
+time                str
+milliseconds        str
+fastestLap          str
+fastestLapTime      str
+statusId            str
+rank                str
+dtype: object
+
+VALEURS MANQUANTES :
+resultId          0
+raceId            0
+driverId          0
+constructorId     0
+number            0
+grid              0
+position          0
+positionText      0
+positionOrder     0
+points            0
+laps              0
+time              0
+milliseconds      0
+fastestLap        0
+fastestLapTime    0
+statusId          0
+rank              0
+dtype: int64
+
+
+======================================================================
+FICHIER : status.csv
+======================================================================
+
+Dimensions : (141, 2)
+
+COLONNES :
+['statusId', 'status']
+
+TYPES :
+statusId    int64
+status        str
+dtype: object
+
+VALEURS MANQUANTES :
+statusId    0
+status      0
+dtype: int64
+
