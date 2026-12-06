@@ -1,23 +1,23 @@
 # F1 2026 — Predictions ML
 
-Prédiction des résultats du championnat F1 2026 (positions, podium, classements) avec **ExtraTrees** + **HistGradientBoosting**.  
-API **FastAPI** + front **React/Vite** (dark mode, capture mobile).
+Predicting the 2026 Formula 1 championship results (race positions, podium, standings) with **ExtraTrees** + **HistGradientBoosting**.  
+**FastAPI** backend + **React/Vite** frontend (dark mode, mobile capture).
 
-## Résultats
+## Results
 
-### Prédictions — Abu Dhabi GP (Top 8)
-![Prédictions Abu Dhabi](Results/prediction-abu-dhabi-grand-prix-2026-top8-mobile.png)
-*Positions prédites et probabilités de podium (scénario après qualifications).*
+### Predictions — Abu Dhabi GP (Top 8)
+![Abu Dhabi Predictions](Results/prediction-abu-dhabi-grand-prix-2026-top8-mobile.png)
+*Predicted positions and podium probabilities (post-qualifying scenario).*
 
-### Classement constructeurs 2026 (Top 8)
-![Classement constructeurs](Results/classement-constructeurs-2026-top8-mobile.png)
-*Points réels + gain prédit sur Abu Dhabi.*
+### 2026 Constructors' Championship (Top 8)
+![Constructors' Championship](Results/classement-constructeurs-2026-top8-mobile.png)
+*Actual points + predicted gain at Abu Dhabi.*
 
-### Classement final projeté (Top 8)
-![Classement final projeté](Results/classement-final-projete-2026-top8-mobile.png)
-*Points actuels + estimation du classement final.*
+### Projected Final Standings (Top 8)
+![Projected Final Standings](Results/classement-final-projete-2026-top8-mobile.png)
+*Current points + estimated final standings.*
 
-## Lancer le projet
+## Getting Started
 
 ```bash
 # Backend (Python 3.13)
@@ -30,4 +30,4 @@ npm install
 npm run dev
 ```
 
-Voir `RUN.txt` pour le guide détaillé.
+See `RUN.txt` for the detailed guide.
